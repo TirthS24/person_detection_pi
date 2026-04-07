@@ -1,0 +1,24 @@
+# ============================================================
+# requirements.txt — Pantry People Counter
+# Raspberry Pi 5 + Hailo8 AI HAT
+# Python 3.11 (Raspberry Pi OS Bookworm)
+# ============================================================
+# Install with:
+#   pip install -r requirements.txt --extra-index-url https://www.piwheels.org/simple
+# ============================================================
+
+# --- Slack Bot ---
+# PyPI: https://pypi.org/project/slack-bolt/
+slack-bolt>=1.26.0
+
+# --- HTTP client (LLM server calls) ---
+# PyPI: https://pypi.org/project/requests/
+requests>=2.31.0
+
+# --- Numerical computing (pinned: Hailo system libs require numpy <2.0 on RPi) ---
+# PyPI: https://pypi.org/project/numpy/
+numpy>=1.24.0,<2.0.0
+
+# --- OpenCV headless (no GUI dependencies, ARM64 wheel via piwheels) ---
+# PyPI: https://pypi.org/project/opencv-python-headless/
+opencv-python-headless>=4.8.0,<4.13.0
